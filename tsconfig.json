@@ -19,5 +19,5 @@
       "#cds-models/*": ["./@cds-models/*"]
     }
   },
-  "include": ["srv", "test", "server.ts"]
+  "include": ["srv", "test", "server.ts", "scripts"]
 }
